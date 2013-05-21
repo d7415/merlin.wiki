@@ -1,5 +1,7 @@
 As of Round 52, this fork will be split into a number of branches with different target audiences.
 
+To choose a branch or tag, use `git checkout branch-or-tag-name`
+
 ##Main Branches
 ###master
 The main, original branch. This is a heavily modified version, but essentially behaves like ellonweb's.
