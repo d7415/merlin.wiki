@@ -1,6 +1,6 @@
 As of Round 52, this fork will be split into a number of branches with different target audiences.
 
-To choose a branch or tag, use `git checkout branch-or-tag-name`
+To choose a branch or tag, use `git checkout branch-or-tag-name`. If one is missing from your machine, try `git fetch` first.
 
 ##Main Branches
 ###master
