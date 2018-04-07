@@ -2,7 +2,7 @@ Merlin and Arthur can be run as systemd services. Sample unit files are provided
 
 # Installation
 ## Notes
-+ These instructions assume you are using Debian Jessie or Stretch, with systemd and are running as a non-root user with sudoer privileges.
++ These instructions assume you are using Debian Jessie or Stretch with systemd and are running as a non-root user with sudoer privileges.
 + If you don't want to use Arthur, don't enable it.
 
 ## Step One: Edit the files
